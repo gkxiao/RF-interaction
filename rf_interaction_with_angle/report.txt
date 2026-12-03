@@ -1,0 +1,138 @@
+==========================================================================================================================================================================
+RF Interaction Analysis Report
+Total entries: 47
+Generated from TSV data
+==========================================================================================================================================================================
+
+Idx    Residue  PAtomName    LAtom  Dist     RelDist    RF_total   P2LAngle     L2PAngle     Category             Note                          
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+25     PHE432   CE1          2      3.935    +0.395     4.349      69.0         18.9         Strong contact       
+9      ASN85    ND2          0      3.206    -0.114     3.761      37.6         33.3         Classical H-bond     Strong polar anchor
+23     PHE432   CD1          14     3.994    +0.454     3.696      101.7        4.6          Aromatic stacking    Pi-stacking candidate
+29     PHE432   CZ           4      3.514    -0.026     3.158      76.9         2.6          Aromatic stacking    Pi-stacking candidate
+28     PHE432   CE1          14     4.011    +0.471     2.834      102.3        22.1         Aromatic stacking    Pi-stacking candidate
+6      GLN82    NE2          24     3.485    +0.325     2.695      46.9         35.2         Classical H-bond     Strong polar anchor
+20     MET109   C            17     3.046    -0.184     2.458      22.4         38.8         Fluorine-related     Hydrophobic/polar contact, no H-bond
+38     PHE450   CE1          7      3.588    +0.048     2.313      30.9         23.5         Strong contact       
+27     PHE432   CE1          15     3.964    +0.424     2.162      83.7         110.2        Aromatic stacking    Pi-stacking candidate
+24     PHE432   CE2          10     3.700    +0.160     1.735      97.0         77.8         Aromatic stacking    Pi-stacking candidate
+33     PHE450   CD1          16     3.470    -0.070     1.483      49.4         18.7         Aromatic contact     
+19     MET109   CB           4      3.902    +0.362     1.471      11.9         30.3         Moderate contact     
+45     SER461   CB           18     3.285    +0.055     1.443      54.9         29.8         Fluorine-related     Hydrophobic/polar contact, no H-bond
+8      ASN85    C            8      3.799    +0.259     1.404      31.6         48.2         Moderate contact     
+5      PHE78    CE2          4      3.908    +0.368     1.308      17.6         50.3         Aromatic contact     
+30     PHE432   CZ           10     3.706    +0.166     1.300      97.4         98.2         Aromatic contact     
+21     THR110   CA           17     3.341    +0.111     1.229      39.0         24.1         Fluorine-related     Hydrophobic/polar contact, no H-bond
+31     PHE432   CZ           3      3.825    +0.285     1.206      69.7         105.9        Aromatic contact     
+44     VAL458   CG2          26     4.038    +0.378     1.196      62.6         54.3         Moderate contact     
+26     PHE432   CE1          3      3.957    +0.417     1.112      76.0         109.7        Aromatic contact     
+0      CYS26    CB           20     3.576    +0.346     1.098      41.5         10.9         Fluorine-related     Hydrophobic/polar contact, no H-bond
+18     MET109   CB           17     3.496    +0.266     1.050      30.7         83.1         Fluorine-related     Hydrophobic/polar contact, no H-bond
+15     THR106   CG2          6      3.871    +0.331     1.006      63.4         46.5         Aromatic contact     
+13     TYR89    CB           8      3.567    +0.027     0.974      26.0         33.2         Non-competitive      
+41     PRO455   CA           19     3.373    +0.143     0.970      45.9         43.9         Fluorine-related     Hydrophobic/polar contact, no H-bond
+1      THR30    OG1          25     3.055    +0.055     0.937      9.1          55.1         Non-competitive      
+4      PHE78    CE2          10     3.350    -0.190     0.936      27.1         48.4         Aromatic contact     Shorter than optimal
+11     CYS86    CA           8      3.678    +0.138     0.895      20.3         66.6         Non-competitive      
+40     ILE453   CG2          26     3.643    -0.017     0.855      24.6         24.9         Non-competitive      
+39     CYS451   SG           20     3.579    +0.229     0.838      86.4         52.3         Fluorine-related     Hydrophobic/polar contact, no H-bond
+7      ASN85    O            8      3.530    +0.260     0.701      87.1         29.4         Non-competitive      
+32     LEU449   CD2          5      3.926    +0.386     0.694      93.0         33.6         Non-competitive      
+10     CYS86    SG           12     4.085    +0.425     0.686      74.9         50.9         Non-competitive      
+43     PRO455   CG           19     3.214    -0.016     0.682      80.5         18.1         Fluorine-related     Hydrophobic/polar contact, no H-bond
+36     PHE450   CE1          16     3.477    -0.063     0.645      50.3         37.3         Aromatic contact     
+2      VAL34    CG2          12     3.673    +0.133     0.642      49.8         58.8         Non-competitive      
+3      VAL34    CG2          8      4.018    +0.478     0.591      47.4         113.9        Non-competitive      
+42     PRO455   CB           19     3.317    +0.087     0.528      113.3        18.8         Fluorine-related     Hydrophobic/polar contact, no H-bond
+46     SER461   OG           18     3.140    +0.180     0.487      96.9         29.2         Fluorine-related     Potential H-bond? Check manually
+14     THR106   CG2          22     3.226    -0.204     0.445      57.3         55.6         Non-competitive      Shorter than optimal
+22     THR110   N            17     3.137    +0.017     0.434      111.5        35.6         Fluorine-related     Hydrophobic/polar contact, no H-bond
+17     MET109   CE           22     3.720    +0.290     0.318      104.2        57.4         Non-competitive      
+34     PHE450   CD1          0      3.384    -0.046     0.298      40.8         84.4         Non-competitive      
+16     MET109   SD           22     3.711    +0.161     0.296      64.1         38.9         Non-competitive      
+35     PHE450   CE1          1      3.341    -0.089     0.271      47.9         99.3         Non-competitive      
+37     PHE450   CE1          0      3.404    -0.026     0.163      42.9         65.2         Non-competitive      
+12     CYS86    N            8      3.871    +0.441     0.117      123.4        63.5         Non-competitive      
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+====================================================================================================
+CLASSIFICATION SUMMARY
+====================================================================================================
+
+Non-competitive (16 entries, avg RF = 0.56)
+   TYR89 CB -- LAtom8: dist=3.567Å, RF=0.974
+   THR30 OG1 -- LAtom25: dist=3.055Å, RF=0.937
+   CYS86 CA -- LAtom8: dist=3.678Å, RF=0.895
+   ILE453 CG2 -- LAtom26: dist=3.643Å, RF=0.855
+   ASN85 O -- LAtom8: dist=3.530Å, RF=0.701
+   ... and 11 more
+
+Fluorine-related (11 entries, avg RF = 1.02)
+   MET109 C -- LAtom17: dist=3.046Å, RF=2.458
+   SER461 CB -- LAtom18: dist=3.285Å, RF=1.443
+   THR110 CA -- LAtom17: dist=3.341Å, RF=1.229
+   CYS26 CB -- LAtom20: dist=3.576Å, RF=1.098
+   MET109 CB -- LAtom17: dist=3.496Å, RF=1.050
+   ... and 6 more
+
+Aromatic contact (8 entries, avg RF = 1.12)
+   PHE450 CD1 -- LAtom16: dist=3.470Å, RF=1.483
+   PHE78 CE2 -- LAtom4: dist=3.908Å, RF=1.308
+   PHE432 CZ -- LAtom10: dist=3.706Å, RF=1.300
+   PHE432 CZ -- LAtom3: dist=3.825Å, RF=1.206
+   PHE432 CE1 -- LAtom3: dist=3.957Å, RF=1.112
+   ... and 3 more
+
+Aromatic stacking (5 entries, avg RF = 2.72)
+   PHE432 CD1 -- LAtom14: dist=3.994Å, RF=3.696
+   PHE432 CZ -- LAtom4: dist=3.514Å, RF=3.158
+   PHE432 CE1 -- LAtom14: dist=4.011Å, RF=2.834
+   PHE432 CE1 -- LAtom15: dist=3.964Å, RF=2.162
+   PHE432 CE2 -- LAtom10: dist=3.700Å, RF=1.735
+
+Moderate contact (3 entries, avg RF = 1.36)
+   MET109 CB -- LAtom4: dist=3.902Å, RF=1.471
+   ASN85 C -- LAtom8: dist=3.799Å, RF=1.404
+   VAL458 CG2 -- LAtom26: dist=4.038Å, RF=1.196
+
+Strong contact (2 entries, avg RF = 3.33)
+   PHE432 CE1 -- LAtom2: dist=3.935Å, RF=4.349
+   PHE450 CE1 -- LAtom7: dist=3.588Å, RF=2.313
+
+Classical H-bond (2 entries, avg RF = 3.23)
+   ASN85 ND2 -- LAtom0: dist=3.206Å, RF=3.761
+   GLN82 NE2 -- LAtom24: dist=3.485Å, RF=2.695
+
+====================================================================================================
+KEY FINDINGS
+====================================================================================================
+
+1. Top 3 competitive interactions (by RF_total):
+   - PHE432 CE1 ↔ LAtom2: RF=4.35, dist=3.935Å, RelDist=+0.395 (Strong contact)
+   - ASN85 ND2 ↔ LAtom0: RF=3.76, dist=3.206Å, RelDist=-0.114 (Classical H-bond)
+   - PHE432 CD1 ↔ LAtom14: RF=3.70, dist=3.994Å, RelDist=+0.454 (Aromatic stacking)
+
+2. Fluorine interactions (11 contacts):
+   LAtom17 -- MET109 C: dist=3.046Å, RF=2.458, RelDist=-0.184
+   LAtom18 -- SER461 CB: dist=3.285Å, RF=1.443, RelDist=+0.055
+   LAtom17 -- THR110 CA: dist=3.341Å, RF=1.229, RelDist=+0.111
+   LAtom20 -- CYS26 CB: dist=3.576Å, RF=1.098, RelDist=+0.346
+   LAtom17 -- MET109 CB: dist=3.496Å, RF=1.050, RelDist=+0.266
+   LAtom19 -- PRO455 CA: dist=3.373Å, RF=0.970, RelDist=+0.143
+   LAtom20 -- CYS451 SG: dist=3.579Å, RF=0.838, RelDist=+0.229
+   LAtom19 -- PRO455 CG: dist=3.214Å, RF=0.682, RelDist=-0.016
+   LAtom19 -- PRO455 CB: dist=3.317Å, RF=0.528, RelDist=+0.087
+   LAtom18 -- SER461 OG: dist=3.140Å, RF=0.487, RelDist=+0.180
+   LAtom17 -- THR110 N: dist=3.137Å, RF=0.434, RelDist=+0.017
+   ⚠ Some fluorine contacts involve polar protein atoms; manual inspection recommended.
+
+3. Aromatic stacking/contacts (13 contacts):
+   PHE432 CD1 ↔ LAtom14: RF=3.70, dist=3.994Å
+   PHE432 CZ ↔ LAtom4: RF=3.16, dist=3.514Å
+   PHE432 CE1 ↔ LAtom14: RF=2.83, dist=4.011Å
+   PHE432 CE1 ↔ LAtom15: RF=2.16, dist=3.964Å
+   PHE432 CE2 ↔ LAtom10: RF=1.73, dist=3.700Å
+
+====================================================================================================
+Report generated by analyze_rf.py
+====================================================================================================
